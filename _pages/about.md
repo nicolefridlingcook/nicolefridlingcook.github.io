@@ -15,4 +15,5 @@ See my [publications](/publications/), [talks](/talks/) and [CV](/cv/).
 
 Contact
 ======
-[Nfridlingcook@miami.edu](mailto:Nfridlingcook@miami.edu)
+* Email: [Nfridlingcook@miami.edu](mailto:Nfridlingcook@miami.edu)
+* LinkedIn: [nicolefridlingcook](https://www.linkedin.com/in/nicolefridlingcook/)

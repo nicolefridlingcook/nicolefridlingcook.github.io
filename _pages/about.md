@@ -17,3 +17,4 @@ Contact
 ======
 * Email: [Nfridlingcook@miami.edu](mailto:Nfridlingcook@miami.edu)
 * LinkedIn: [nicolefridlingcook](https://www.linkedin.com/in/nicolefridlingcook/)
+* X (Twitter): [@nioclef](https://x.com/nioclef)
